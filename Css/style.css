@@ -1,4 +1,4 @@
-*{
+* {
     padding: 0;
     margin: 0;
     font-family: 'Poppins', sans-serif;
@@ -14,33 +14,40 @@ body {
     justify-content: center;
     align-items: center;
     height: 100vh;
-
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto;
 }
 
 .container .calculator h1 {
-   font-size: 25px;
-   color: burlywood;
-   margin-bottom: 20px;
+    font-size: 25px;
+    color: burlywood;
+    margin-bottom: 20px;
 }
 
 .container .calculator .inputContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100px;
     background-color: rgba(255, 246, 246, 0.2);
     padding: 20px 40px 20px 30px;
     border-radius: 7px;
 }
 
-.container .calculator .inputContainer input{
+.container .calculator .inputContainer input {
     border: 0;
     outline: 0;
-    width: 180px;
+    width: 100%;
+    box-sizing: border-box;
     margin-right: 20px;
-    cursor: pointer; 
+    cursor: pointer;
     padding: 7px 10px;
     border-radius: 7px;
     font-size: 15px;
-} 
+}
 
-.container .calculator .inputContainer button{
+.container .calculator .inputContainer button {
     border: 0;
     outline: 0;
     cursor: pointer;
@@ -66,23 +73,48 @@ p span {
     cursor: pointer;
 }
 
-.error{
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    input {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+.error {
     animation: shake 0.1s linear 10;
-  }
-  @keyframes shake {
-    0%{
+}
+
+@keyframes shake {
+    0% {
         transform: translateX(0);
     }
-    25%{
+
+    25% {
         transform: translateX(-2px);
     }
-    50%{
+
+    50% {
         transform: translateX(0);
     }
-    75%{
+
+    75% {
         transform: translateX(-2px);
     }
-    100%{
+
+    100% {
         transform: translateX(0);
     }
-  }
+}
