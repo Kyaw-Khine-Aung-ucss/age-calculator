@@ -39,14 +39,14 @@ Age-Calculator/
 https://github.com/Kyaw-Khine-Aung-ucss/age-calculator
 
 ## 🌐 Live Demo
-https://kyaw-khine-aung-age-calculator.netlify.app/
+https://kyaw-kyaw-aung-age-calculator.netlify.app/
 
 ## 👨‍💻 Author
 
 **Kyaw Khine Aung**
 
 - GitHub: https://github.com/Kyaw-Khine-Aung-ucss
-- Portfolio: https://your-portfolio-link.netlify.app/
+- Portfolio: https://kyaw-khine-aung-portfolio.netlify.app/
 
 ---
 
